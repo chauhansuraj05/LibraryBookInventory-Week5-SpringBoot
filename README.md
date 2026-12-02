@@ -127,6 +127,83 @@ The application is deployed using:
 
 All eight API operations were tested successfully using Postman and the live deployment.
 
+## API Testing with Postman
+
+The REST APIs can be tested using Postman.
+
+### Live API Base URL
+
+```text
+https://librarybookinventory-week5-springboot.onrender.com/api/books
+```
+
+### Available API Requests
+
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/books` | Retrieve all books |
+| GET | `/api/books/JAVA101` | Retrieve a book by ISBN |
+| GET | `/api/books/search/title?title=Java` | Search books by title |
+| GET | `/api/books/search/author?author=James` | Search books by author |
+| GET | `/api/books/count` | Count total books |
+| POST | `/api/books` | Add a new book |
+| PUT | `/api/books/SPRING101` | Update a book |
+| DELETE | `/api/books/SPRING101` | Delete a book |
+
+### Example POST Request
+
+**Method:** POST
+
+**URL:**
+```text
+https://librarybookinventory-week5-springboot.onrender.com/api/books
+```
+
+**Body → raw → JSON**
+
+```json
+{
+  "isbn": "SPRING101",
+  "title": "Spring Boot Basics",
+  "author": "Craig Walls",
+  "publicationYear": 2024
+}
+```
+
+### Example PUT Request
+
+**Method:** PUT
+
+**URL:**
+```text
+https://librarybookinventory-week5-springboot.onrender.com/api/books/SPRING101
+```
+
+**Body → raw → JSON**
+
+```json
+{
+  "isbn": "SPRING101",
+  "title": "Spring Boot Masterclass",
+  "author": "Craig Walls",
+  "publicationYear": 2025
+}
+```
+
+### Example DELETE Request
+
+**Method:** DELETE
+
+**URL:**
+```text
+https://librarybookinventory-week5-springboot.onrender.com/api/books/SPRING101
+```
+
+No request body is required.
+
+### Testing Results
+
+All 8 API operations were successfully tested using Postman against the deployed application.
 ## Author
 
 **Suraj Chauhan**
